@@ -1,1 +1,467 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smoking & The Respiratory System</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #243247;
+    line-height: 1.7;
+}
+
+header {
+    background: #123456;
+    color: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h2 {
+    font-size: 21px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #65d6cf;
+}
+
+.hero {
+    background: linear-gradient(135deg, #123456, #167c91);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #e0f4f5;
+}
+
+.tag {
+    display: inline-block;
+    background: #d9f5f1;
+    color: #126b70;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+section {
+    max-width: 1050px;
+    margin: auto;
+    padding: 65px 25px;
+}
+
+section h2 {
+    font-size: 29px;
+    color: #123456;
+    margin-bottom: 18px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    border-top: 4px solid #168c98;
+}
+
+.card h3 {
+    color: #126b70;
+    margin-bottom: 10px;
+}
+
+.highlight {
+    background: #e0f4f5;
+    padding: 22px;
+    border-left: 5px solid #168c98;
+    border-radius: 7px;
+    margin-top: 22px;
+}
+
+.quiz {
+    background: #e9f1f8;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.quiz button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cbd8e5;
+    background: white;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.quiz button:hover {
+    background: #d9f5f1;
+}
+
+#result {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    background: #123456;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>Respiratory Health</h2>
+    <nav>
+        <a href="#system">The System</a>
+        <a href="#smoking">Smoking</a>
+        <a href="#effects">Effects</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <span class="tag">YEAR 8 SCIENCE PROJECT</span>
+    <h1>Smoking & The Respiratory System</h1>
+    <p>
+        Discover how smoking affects the lungs, airways
+        and the body's ability to breathe.
+    </p>
+</div>
+
+<section id="system">
+    <h2>What is the respiratory system?</h2>
+
+    <p>
+        The respiratory system is the group of organs that
+        allows us to breathe. Its main job is to bring oxygen
+        into the body and remove carbon dioxide.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Nose and mouth</h3>
+            <p>Air enters the body through the nose or mouth.</p>
+        </div>
+
+        <div class="card">
+            <h3>Trachea</h3>
+            <p>The windpipe carries air towards the lungs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Bronchi</h3>
+            <p>Two main airways carry air into each lung.</p>
+        </div>
+
+        <div class="card">
+            <h3>Alveoli</h3>
+            <p>Tiny air sacs where oxygen enters the blood
+            and carbon dioxide leaves it.</p>
+        </div>
+    </div>
+</section>
+
+<section id="smoking">
+    <h2>What is in cigarette smoke?</h2>
+
+    <p>
+        Cigarette smoke contains thousands of chemicals.
+        Some of these substances are particularly harmful
+        to the human body.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Tar</h3>
+            <p>A sticky substance that contains harmful chemicals
+            and can damage the lungs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Nicotine</h3>
+            <p>An addictive chemical that makes people want
+            to continue smoking.</p>
+        </div>
+
+        <div class="card">
+            <h3>Carbon monoxide</h3>
+            <p>A poisonous gas that reduces the blood's ability
+            to carry oxygen.</p>
+        </div>
+    </div>
+</section>
+
+<section id="effects">
+    <h2>How does smoking affect the lungs?</h2>
+
+    <p>
+        Smoking can damage several parts of the respiratory
+        system. Over time, this can make breathing more difficult.
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Damage to cilia</h3>
+            <p>Cilia are tiny hairs inside the airways.
+            They help move mucus and trapped particles out
+            of the lungs. Smoking damages these hairs.</p>
+        </div>
+
+        <div class="card">
+            <h3>More mucus</h3>
+            <p>Smoking irritates the airways and can cause
+            them to produce more mucus, contributing
+            to coughing.</p>
+        </div>
+
+        <div class="card">
+            <h3>Alveoli damage</h3>
+            <p>Smoking can damage the tiny air sacs.
+            This reduces the lungs' ability to exchange
+            oxygen and carbon dioxide.</p>
+        </div>
+
+        <div class="card">
+            <h3>Breathing difficulties</h3>
+            <p>Damaged and inflamed airways can make
+            breathing harder, especially during exercise.</p>
+        </div>
+    </div>
+
+    <div class="highlight">
+        <strong>Did you know?</strong>
+        Your lungs contain millions of tiny air sacs
+        called alveoli. They provide a large surface
+        area for gas exchange.
+    </div>
+</section>
+
+<section>
+    <h2>Long-term health effects</h2>
+
+    <p>
+        Long-term smoking can increase the risk of several
+        serious diseases, including:
+    </p>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Chronic bronchitis</h3>
+            <p>Long-term inflammation of the airways,
+            often causing coughing and mucus.</p>
+        </div>
+
+        <div class="card">
+            <h3>Emphysema</h3>
+            <p>A condition where the walls of alveoli
+            become damaged, making gas exchange harder.</p>
+        </div>
+
+        <div class="card">
+            <h3>Lung cancer</h3>
+            <p>Smoking greatly increases the risk of
+            developing lung cancer.</p>
+        </div>
+    </div>
+</section>
+
+<section id="quiz">
+    <h2>Test your knowledge</h2>
+    <p>Answer this short quiz to see what you have learned.</p>
+
+    <div class="quiz">
+        <h3 id="question">What is the main job of the respiratory system?</h3>
+
+        <div id="answers"></div>
+
+        <p id="result"></p>
+        <p id="progress"></p>
+    </div>
+</section>
+
+<footer>
+    <p>Smoking & The Respiratory System</p>
+    <p>Year 8 Science Educational Project</p>
+</footer>
+
+<script>
+const questions = [
+    {
+        question: "What is the main job of the respiratory system?",
+        answers: [
+            "To digest food",
+            "To exchange oxygen and carbon dioxide",
+            "To pump blood"
+        ],
+        correct: 1
+    },
+    {
+        question: "What are alveoli?",
+        answers: [
+            "Tiny air sacs in the lungs",
+            "Bones in the chest",
+            "Muscles in the arms"
+        ],
+        correct: 0
+    },
+    {
+        question: "What do cilia do?",
+        answers: [
+            "Pump blood",
+            "Break down food",
+            "Help remove mucus and trapped particles"
+        ],
+        correct: 2
+    },
+    {
+        question: "Which chemical in cigarette smoke is addictive?",
+        answers: [
+            "Oxygen",
+            "Nicotine",
+            "Water"
+        ],
+        correct: 1
+    }
+];
+
+let currentQuestion = 0;
+let score = 0;
+
+function loadQuestion() {
+    const q = questions[currentQuestion];
+
+    document.getElementById("question").textContent = q.question;
+    document.getElementById("result").textContent = "";
+    document.getElementById("progress").textContent =
+        "Question " + (currentQuestion + 1) + " of " + questions.length;
+
+    const answers = document.getElementById("answers");
+    answers.innerHTML = "";
+
+    q.answers.forEach((answer, index) => {
+        const button = document.createElement("button");
+        button.textContent = answer;
+
+        button.onclick = () => checkAnswer(index);
+        answers.appendChild(button);
+    });
+}
+
+function checkAnswer(index) {
+    const correct = questions[currentQuestion].correct;
+    const result = document.getElementById("result");
+
+    if (index === correct) {
+        score++;
+        result.textContent = "Correct! Well done.";
+    } else {
+        result.textContent =
+            "Not quite! The correct answer is: " +
+            questions[currentQuestion].answers[correct];
+    }
+
+    const buttons = document.querySelectorAll("#answers button");
+    buttons.forEach(button => button.disabled = true);
+
+    const next = document.createElement("button");
+
+    if (currentQuestion < questions.length - 1) {
+        next.textContent = "Next question";
+        next.onclick = () => {
+            currentQuestion++;
+            loadQuestion();
+        };
+    } else {
+        next.textContent = "See results";
+        next.onclick = showResults;
+    }
+
+    document.getElementById("answers").appendChild(next);
+}
+
+function showResults() {
+    document.querySelector(".quiz").innerHTML =
+        "<h3>Quiz complete!</h3>" +
+        "<p>You scored " + score + " out of " +
+        questions.length + ".</p>" +
+        "<button onclick='restartQuiz()'>Try again</button>";
+}
+
+function restartQuiz() {
+    currentQuestion = 0;
+    score = 0;
+    loadQuestion();
+}
+
+loadQuestion();
+</script>
+
+</body>
+</html>
